@@ -1,0 +1,6 @@
+/payload/
+/release/
+/src/bin/
+/src/obj/
+*.user
+*.pdb
